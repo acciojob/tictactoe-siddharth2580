@@ -1,1 +1,40 @@
-/*  your css code here. If applicable */
+.container {
+  max-width: 500px;
+  margin: 30px auto;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.input-group {
+  margin: 10px 0;
+}
+
+.message {
+  margin: 15px 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.cell {
+  border: 1px solid #333;
+  background-color: #f4b6c2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.cell.win {
+  background-color: #800080;
+  color: #fff;
+}
